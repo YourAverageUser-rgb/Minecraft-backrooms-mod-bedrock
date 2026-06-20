@@ -1,0 +1,17 @@
+{
+  "backrooms:wallpaper_wall": {
+    "sound": "stone"
+  },
+  "backrooms:damp_carpet": {
+    "sound": "cloth"
+  },
+  "backrooms:ceiling_tile": {
+    "sound": "stone"
+  },
+  "backrooms:exit_marker": {
+    "sound": "amethyst_block"
+  },
+  "backrooms:rescue_ladder": {
+    "sound": "ladder"
+  }
+}

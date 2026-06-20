@@ -1,0 +1,38 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "backrooms:hub_warden",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["backrooms_mob", "monster", "boss", "hub_warden"] },
+      "minecraft:health": { "value": 220, "max": 220 },
+      "minecraft:collision_box": { "width": 1.2, "height": 3.6 },
+      "minecraft:movement": { "value": 0.22 },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:navigation.walk": { "can_path_over_water": false, "avoid_water": true, "avoid_damage_blocks": false },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+      "minecraft:knockback_resistance": { "value": 1 },
+      "minecraft:attack": { "damage": 10 },
+      "minecraft:persistent": {},
+      "minecraft:boss": { "should_darken_sky": false, "hud_range": 60 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "must_see": true,
+        "reselect_targets": true,
+        "within_radius": 40,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 40 }
+        ]
+      },
+      "minecraft:behavior.melee_attack": { "priority": 2, "track_target": true, "speed_multiplier": 1.0 },
+      "minecraft:behavior.random_stroll": { "priority": 6, "speed_multiplier": 0.7 },
+      "minecraft:loot": { "table": "loot_tables/backrooms/boss_drops.json" }
+    }
+  }
+}

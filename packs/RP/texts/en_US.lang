@@ -1,0 +1,23 @@
+pack.name.rp=Backrooms
+pack.description.rp=Visuals, sounds, and creatures for the Backrooms add-on.
+
+tile.backrooms:wallpaper_wall.name=Backrooms Wallpaper
+tile.backrooms:damp_carpet.name=Damp Carpet
+tile.backrooms:ceiling_tile.name=Backrooms Ceiling Tile
+tile.backrooms:exit_marker.name=Flickering Exit Marker
+tile.backrooms:rescue_ladder.name=Rescue Ladder
+
+item.backrooms:almond_water.name=Almond Water
+item.backrooms:static_charm.name=Static Charm
+item.backrooms:tape_reel.name=Tape Reel
+item.backrooms:wardens_eye.name=Warden's Eye
+
+entity.backrooms:gaunt.name=Gaunt
+entity.backrooms:rictus.name=Rictus
+entity.backrooms:howler.name=Howler
+entity.backrooms:hub_warden.name=Hub Warden
+
+item.spawn_egg.entity.backrooms:gaunt.name=Gaunt Spawn Egg
+item.spawn_egg.entity.backrooms:rictus.name=Rictus Spawn Egg
+item.spawn_egg.entity.backrooms:howler.name=Howler Spawn Egg
+item.spawn_egg.entity.backrooms:hub_warden.name=Hub Warden Spawn Egg

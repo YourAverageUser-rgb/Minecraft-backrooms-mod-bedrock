@@ -1,0 +1,35 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "backrooms:ceiling_tile",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "backrooms_ceiling",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 80
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 4000
+      },
+      "minecraft:friction": 0.4,
+      "minecraft:light_dampening": 15,
+      "minecraft:light_emission": 6,
+      "minecraft:map_color": "#cfc079",
+      "minecraft:flammable": {
+        "catch_chance_modifier": 0,
+        "destroy_chance_modifier": 0
+      }
+    }
+  }
+}

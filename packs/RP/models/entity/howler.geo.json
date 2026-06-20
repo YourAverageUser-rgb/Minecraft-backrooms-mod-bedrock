@@ -1,0 +1,203 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.backrooms_howler",
+        "texture_width": 146,
+        "texture_height": 23,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.578125,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                8,
+                -7.0
+              ],
+              "size": [
+                8,
+                7,
+                14
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            15,
+            -7.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                11.5,
+                -13.0
+              ],
+              "size": [
+                7,
+                7,
+                7
+              ],
+              "uv": [
+                46,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail",
+          "pivot": [
+            0,
+            13,
+            7.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                11,
+                6.0
+              ],
+              "size": [
+                3,
+                6,
+                3
+              ],
+              "uv": [
+                76,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_front_right",
+          "pivot": [
+            -2.0,
+            8,
+            -4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                0,
+                -6.0
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                90,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_front_left",
+          "pivot": [
+            2.0,
+            8,
+            -4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.5,
+                0,
+                -6.0
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                104,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_back_right",
+          "pivot": [
+            -2.0,
+            8,
+            4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                0,
+                3.0
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                118,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_back_left",
+          "pivot": [
+            2.0,
+            8,
+            4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.5,
+                0,
+                3.0
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                132,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

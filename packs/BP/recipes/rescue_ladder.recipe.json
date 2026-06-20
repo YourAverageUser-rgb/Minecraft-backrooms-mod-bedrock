@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "backrooms:rescue_ladder"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "S#S",
+      "S#S",
+      "S#S"
+    ],
+    "key": {
+      "S": { "item": "minecraft:stick" },
+      "#": { "item": "minecraft:redstone" }
+    },
+    "result": { "item": "backrooms:rescue_ladder", "count": 1 }
+  }
+}

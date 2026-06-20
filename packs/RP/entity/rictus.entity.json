@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "backrooms:rictus",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/rictus" },
+      "geometry": { "default": "geometry.backrooms_rictus" },
+      "animations": { "walk": "animation.backrooms.humanoid_walk" },
+      "scripts": { "animate": ["walk"] },
+      "render_controllers": ["controller.render.backrooms_rictus"],
+      "spawn_egg": { "base_color": "#e0d6bc", "overlay_color": "#963c3c" }
+    }
+  }
+}

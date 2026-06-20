@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "backrooms:almond_water",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": { "texture": "almond_water" },
+      "minecraft:display_name": { "value": "item.backrooms:almond_water.name" },
+      "minecraft:max_stack_size": 16,
+      "minecraft:glint": true,
+      "minecraft:hand_equipped": false,
+      "minecraft:use_animation": "drink",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.2,
+        "movement_modifier": 0.2
+      },
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation_modifier": "supernatural",
+        "can_always_eat": true,
+        "using_converts_to": "minecraft:glass_bottle"
+      }
+    }
+  }
+}

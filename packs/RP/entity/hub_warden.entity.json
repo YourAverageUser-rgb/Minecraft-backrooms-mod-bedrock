@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "backrooms:hub_warden",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/hub_warden" },
+      "geometry": { "default": "geometry.backrooms_hub_warden" },
+      "animations": { "walk": "animation.backrooms.humanoid_walk" },
+      "scripts": { "animate": ["walk"] },
+      "render_controllers": ["controller.render.backrooms_hub_warden"],
+      "spawn_egg": { "base_color": "#282624", "overlay_color": "#a02020" }
+    }
+  }
+}

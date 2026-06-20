@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "backrooms:gaunt",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/gaunt" },
+      "geometry": { "default": "geometry.backrooms_gaunt" },
+      "animations": { "walk": "animation.backrooms.humanoid_walk" },
+      "scripts": { "animate": ["walk"] },
+      "render_controllers": ["controller.render.backrooms_gaunt"],
+      "spawn_egg": { "base_color": "#bcb4a0", "overlay_color": "#5a5142" }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "resource_pack_name": "backrooms_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "almond_water": { "textures": "textures/items/almond_water" },
+    "static_charm": { "textures": "textures/items/static_charm" },
+    "tape_reel": { "textures": "textures/items/tape_reel" },
+    "wardens_eye": { "textures": "textures/items/wardens_eye" }
+  }
+}

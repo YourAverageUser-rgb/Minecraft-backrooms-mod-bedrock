@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "backrooms:howler",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/howler" },
+      "geometry": { "default": "geometry.backrooms_howler" },
+      "animations": { "walk": "animation.backrooms.quadruped_walk" },
+      "scripts": { "animate": ["walk"] },
+      "render_controllers": ["controller.render.backrooms_howler"],
+      "spawn_egg": { "base_color": "#3a3530", "overlay_color": "#8c8478" }
+    }
+  }
+}
